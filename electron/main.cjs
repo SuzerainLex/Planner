@@ -10,7 +10,7 @@ const {
 const path = require('path');
 const Store = require('electron-store');
 
-const isDev = !app.isPackaged;
+const isDev = process.env.ELECTRON_DEV === '1';
 const store = new Store({
   defaults: {
     notes: [],
